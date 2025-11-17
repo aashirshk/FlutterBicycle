@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153002154212",
+    "project_id": "fir-bicycle",
+    "storage_bucket": "fir-bicycle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153002154212:android:2f2a5b781eb7a26e1134f1",
+        "android_client_info": {
+          "package_name": "com.example.bicycleapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsoY-_OPfz6AmSyjByZkpSJ4P5aCFt4O8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
